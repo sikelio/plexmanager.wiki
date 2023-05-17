@@ -13,4 +13,4 @@ A new tab will we opened and at the end of the URL, you will find a parameter na
 
 ![image](https://github.com/sikelio/plexmanager/assets/40485515/bbe4b518-d1ac-48f8-adf4-d9b0425976a4)
 
-Now keep this token somewhere
+Now keep this token somewhere.
