@@ -1,5 +1,3 @@
-# Getting Plex Media Server Access Token
-
 To get your Plex Media Server Access Token, you will have to login to your Plex in a browser.
 
 Then click on the the three dots one of your medias, and click on "Get Info" in the context menu.
